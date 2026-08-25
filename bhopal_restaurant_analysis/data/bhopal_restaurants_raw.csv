@@ -1,0 +1,683 @@
+restaurant_id,name,locality,cuisine,cost_for_two,rating,votes,restaurant_type,latitude,longitude
+1000,South Indian Point 1000,MP Nagar,South Indian,560.0,3.9,470.0,Dine-in,23.230272,77.428456
+1001,Fast Food Point 1001,MP Nagar,Fast Food,240.0,4.4,64.0,Dine-in,23.232194,77.433017
+1002,Chinese Point 1002,MP Nagar,Chinese,370.0,4.6,805.0,Dine-in,23.226794,77.436254
+1003,Italian Point 1003,MP Nagar,Italian,480.0,3.9,191.0,Delivery Only,23.231491,77.436253
+1004,South Indian Point 1004,MP Nagar,"South Indian, Chinese",410.0,3.8,231.0,Dine-in,23.230931,77.4344
+1005,Biryani Point 1005,MP Nagar,Biryani,530.0,4.5,96.0,Delivery Only,23.227645,77.4245
+1006,Chinese Point 1006,MP Nagar,Chinese,640.0,3.8,71.0,Dine-in,23.222446,77.425799
+1007,Fast Food Point 1007,MP Nagar,Fast Food,630.0,3.6,243.0,Dine-in,23.228665,77.432145
+1008,Italian Point 1008,MP Nagar,Italian,590.0,4.4,75.0,Dine-in,23.240778,77.428611
+1009,Pizza Point 1009,MP Nagar,Pizza,650.0,4.1,112.0,"Dine-in, Delivery",23.236507,77.438417
+1010,Cafe Point 1010,MP Nagar,Cafe,460.0,3.7,6.0,Dine-in,23.225187,77.440255
+1011,Fast Food Point 1011,MP Nagar,Fast Food,660.0,4.0,49.0,Dine-in,23.234515,77.437649
+1012,Chinese Point 1012,MP Nagar,Chinese,630.0,4.1,173.0,Dine-in,23.224805,77.432627
+1013,Italian Point 1013,MP Nagar,Italian,670.0,3.9,65.0,Quick Bites,23.229488,77.432034
+1014,Chinese Point 1014,MP Nagar,Chinese,500.0,3.4,249.0,Dine-in,23.234462,77.426503
+1015,Mughlai Point 1015,MP Nagar,Mughlai,780.0,3.9,52.0,Quick Bites,23.23499,77.421866
+1016,Biryani Point 1016,MP Nagar,Biryani,440.0,4.6,697.0,Dine-in,23.24022,77.44003
+1017,North Indian Point 1017,MP Nagar,North Indian,500.0,4.0,71.0,Dine-in,23.233492,77.426988
+1018,South Indian Point 1018,MP Nagar,"South Indian, Chinese",690.0,4.3,50.0,Dine-in,23.242131,77.442354
+1019,Fast Food Point 1019,MP Nagar,Fast Food,440.0,4.0,311.0,Dine-in,23.234298,77.430979
+1020,Biryani Point 1020,MP Nagar,Biryani,360.0,4.0,178.0,Quick Bites,23.236268,77.419182
+1021,South Indian Point 1021,MP Nagar,South Indian,610.0,4.4,248.0,Quick Bites,23.23156,77.437337
+1022,North Indian Point 1022,MP Nagar,North Indian,680.0,4.2,146.0,Dine-in,23.235259,77.438691
+1023,Street Food Point 1023,MP Nagar,Street Food,400.0,3.5,192.0,Quick Bites,23.239224,77.43264
+1024,Chinese Point 1024,MP Nagar,Chinese,630.0,4.4,165.0,Cafe,23.244895,77.436843
+1025,North Indian Point 1025,MP Nagar,North Indian,410.0,4.3,227.0,Delivery Only,23.230925,77.427325
+1026,Fast Food Point 1026,MP Nagar,Fast Food,650.0,4.4,69.0,Dine-in,23.228363,77.429105
+1027,Fast Food Point 1027,MP Nagar,Fast Food,540.0,4.1,394.0,Dine-in,23.241502,77.425939
+1028,Street Food Point 1028,MP Nagar,Street Food,650.0,4.2,46.0,Delivery Only,23.233631,77.435144
+1029,Pizza Point 1029,MP Nagar,Pizza,620.0,3.9,227.0,Quick Bites,23.236539,77.433563
+1030,Street Food Point 1030,MP Nagar,Street Food,450.0,,277.0,Dine-in,23.237961,77.434555
+1031,South Indian Point 1031,MP Nagar,"South Indian, Chinese",630.0,4.7,20.0,Dine-in,23.228569,77.427838
+1032,South Indian Point 1032,MP Nagar,"South Indian, Chinese",660.0,3.8,24.0,Dine-in,23.239131,77.430377
+1033,Cafe Point 1033,MP NAGAR,Cafe,590.0,4.1,429.0,Dine-in,23.2266,77.43697
+1034,Street Food Point 1034,MP Nagar,Street Food,530.0,3.7,8.0,Dine-in,23.229063,77.432579
+1035,South Indian Point 1035,MP Nagar,"South Indian, Chinese",490.0,4.0,108.0,Delivery Only,23.230868,77.440534
+1036,Pizza Point 1036,MP Nagar,Pizza,560.0,3.6,224.0,Delivery Only,23.231352,77.436628
+1037,South Indian Point 1037,MP Nagar,South Indian,750.0,3.7,23.0,Delivery Only,23.239988,77.430229
+1038,Pizza Point 1038,MP Nagar,Pizza,500.0,3.3,11.0,Dine-in,23.232886,77.429239
+1039,South Indian Point 1039,MP Nagar,South Indian,510.0,4.1,429.0,Dine-in,23.234803,77.437467
+1040,Italian Point 1040,MP Nagar,Italian,810.0,4.1,100.0,Dine-in,23.226599,77.435374
+1041,North Indian Point 1041,MP Nagar,North Indian,510.0,3.7,15.0,Dine-in,23.230404,77.440581
+1042,South Indian Point 1042,MP Nagar,"South Indian, Chinese",800.0,3.8,8.0,Delivery Only,23.23293,77.431206
+1043,Pizza Point 1043,MP Nagar,Pizza,560.0,4.9,410.0,Cafe,23.237107,77.434889
+1044,Street Food Point 1044,MP Nagar,Street Food,690.0,4.2,204.0,Delivery Only,23.246498,77.422287
+1045,Cafe Point 1045,MP Nagar,Cafe,530.0,4.2,589.0,Dine-in,23.228402,77.429804
+1046,Italian Point 1046,MP Nagar,Italian,500.0,4.0,163.0,Dine-in,23.23901,77.431213
+1047,Fast Food Point 1047,MP Nagar,Fast Food,480.0,3.9,197.0,Quick Bites,23.238577,77.437778
+1048,Street Food Point 1048,MP Nagar,Street Food,450.0,3.8,224.0,"Dine-in, Delivery",23.222974,77.426677
+1049,Pizza Point 1049,MP Nagar,Pizza,470.0,4.5,510.0,Dine-in,23.240566,77.439147
+1050,Biryani Point 1050,MP Nagar,Biryani,470.0,3.5,113.0,Quick Bites,23.237792,77.432138
+1051,Street Food Point 1051,MP Nagar,Street Food,590.0,3.9,508.0,Delivery Only,23.240441,77.446859
+1052,Cafe Point 1052,MP Nagar,Cafe,510.0,4.1,469.0,Dine-in,23.22116,77.444623
+1053,Chinese Point 1053,MP NAGAR,Chinese,510.0,4.3,23.0,Cafe,23.228767,77.435462
+1054,South Indian Point 1054,MP Nagar,South Indian,580.0,3.8,12.0,Quick Bites,23.233966,77.426943
+1055,South Indian Point 1055,MP Nagar,"South Indian, Chinese",600.0,3.4,291.0,Quick Bites,23.229715,77.442161
+1056,Italian Point 1056,MP Nagar,Italian,310.0,4.6,469.0,Dine-in,23.230255,77.425048
+1057,Chinese Point 1057,MP Nagar,Chinese,740.0,4.2,261.0,Cafe,23.227075,77.438569
+1058,North Indian Point 1058,MP Nagar,North Indian,480.0,3.0,11.0,Dine-in,23.234118,77.439901
+1059,Chinese Point 1059,MP Nagar,Chinese,610.0,4.0,127.0,Dine-in,23.228317,77.443155
+1060,Mughlai Point 1060,MP Nagar,Mughlai,590.0,4.1,557.0,Dine-in,23.231851,77.429575
+1061,South Indian Point 1061,MP Nagar,South Indian,610.0,3.6,75.0,Dine-in,23.225746,77.429373
+1062,Pizza Point 1062,MP Nagar,Pizza,490.0,4.0,55.0,Quick Bites,23.22831,77.436952
+1063,South Indian Point 1063,MP Nagar,South Indian,390.0,4.7,547.0,Delivery Only,23.231842,77.426981
+1064,Fast Food Point 1064,MP Nagar,Fast Food,540.0,4.6,833.0,Delivery Only,23.235746,77.433482
+1065,Street Food Point 1065,MP NAGAR,Street Food,580.0,4.1,111.0,Dine-in,23.235755,77.445469
+1066,Pizza Point 1066,MP NAGAR,Pizza,590.0,4.1,153.0,Quick Bites,23.231,77.437737
+1067,Biryani Point 1067,MP Nagar,Biryani,420.0,3.9,520.0,Dine-in,23.240063,77.443248
+1068,South Indian Point 1068,MP Nagar,South Indian,450.0,3.9,185.0,Delivery Only,23.230593,77.439357
+1069,Pizza Point 1069,MP Nagar,Pizza,480.0,5.0,116.0,Delivery Only,23.22791,77.438116
+1070,Fast Food Point 1070,MP NAGAR,Fast Food,680.0,3.3,70.0,Dine-in,23.235861,77.444312
+1071,Cafe Point 1071,MP Nagar,Cafe,650.0,4.0,60.0,Quick Bites,23.233612,77.438778
+1072,Pizza Point 1072,MP NAGAR,Pizza,520.0,3.3,559.0,Dine-in,23.235954,77.42577
+1073,Fast Food Point 1073,MP Nagar,Fast Food,610.0,3.2,83.0,Dine-in,23.227092,77.436926
+1074,South Indian Point 1074,MP NAGAR,South Indian,640.0,3.9,106.0,Delivery Only,23.237397,77.430828
+1075,South Indian Point 1075,MP Nagar,"South Indian, Chinese",400.0,3.5,4.0,Dine-in,23.225095,77.432851
+1076,Chinese Point 1076,MP NAGAR,Chinese,560.0,3.1,155.0,Dine-in,23.245486,77.432817
+1077,North Indian Point 1077,MP Nagar,North Indian,400.0,4.0,81.0,Dine-in,23.237385,77.438545
+1078,South Indian Point 1078,MP Nagar,"South Indian, Chinese",490.0,3.8,74.0,Dine-in,23.234853,77.443583
+1079,Street Food Point 1079,MP Nagar,Street Food,520.0,4.1,27.0,Cafe,23.233872,77.439812
+1080,Street Food Point 1080,MP Nagar,Street Food,430.0,4.0,102.0,Dine-in,23.235462,77.431067
+1081,South Indian Point 1081,MP Nagar,"South Indian, Chinese",580.0,3.5,274.0,Dine-in,23.243823,77.43929
+1082,South Indian Point 1082,MP Nagar,"South Indian, Chinese",550.0,4.6,17.0,Delivery Only,23.231057,77.443492
+1083,Cafe Point 1083,MP NAGAR,Cafe,500.0,3.7,72.0,Delivery Only,23.233633,77.424172
+1084,Pizza Point 1084,MP Nagar,Pizza,610.0,3.9,3.0,Dine-in,23.229796,77.431077
+1085,Fast Food Point 1085,New Market,Fast Food,550.0,3.9,332.0,"Dine-in, Delivery",23.247971,77.400353
+1086,South Indian Point 1086,New Market,"South Indian, Chinese",570.0,4.2,138.0,Dine-in,23.233224,77.404224
+1087,North Indian Point 1087,New Market,North Indian,410.0,3.2,96.0,Delivery Only,23.243125,77.405385
+1088,Italian Point 1088,New Market,Italian,500.0,3.5,408.0,Delivery Only,23.232712,77.387967
+1089,Desserts Point 1089,New Market,Desserts,740.0,4.7,45.0,Quick Bites,23.242214,77.394022
+1090,Mughlai Point 1090,NEW MARKET,Mughlai,560.0,4.5,122.0,Cafe,23.233842,77.40983
+1091,Fast Food Point 1091,New Market,Fast Food,440.0,3.4,380.0,Dine-in,23.240676,77.403784
+1092,Continental Point 1092,New Market,Continental,590.0,4.2,310.0,Quick Bites,23.238939,77.413252
+1093,Desserts Point 1093,New Market,Desserts,600.0,3.8,80.0,Delivery Only,23.240515,77.402573
+1094,North Indian Point 1094,New Market,North Indian,580.0,4.8,118.0,Dine-in,23.235765,77.405739
+1095,North Indian Point 1095,New Market,"North Indian, Mughlai",610.0,3.9,165.0,Dine-in,23.244488,77.395515
+1096,North Indian Point 1096,New Market,North Indian,390.0,4.1,371.0,Delivery Only,23.238291,77.402289
+1097,Mughlai Point 1097,New Market,Mughlai,440.0,3.6,43.0,Dine-in,23.241152,77.395345
+1098,Street Food Point 1098,New Market,Street Food,700.0,3.9,18.0,Delivery Only,23.237531,77.415834
+1099,South Indian Point 1099,New Market,South Indian,380.0,5.0,112.0,Dine-in,23.245183,77.412796
+1100,South Indian Point 1100,New Market,"South Indian, Chinese",590.0,4.5,340.0,Dine-in,23.234758,77.392087
+1101,Desserts Point 1101,New Market,Desserts,600.0,3.3,343.0,Delivery Only,23.235983,77.401081
+1102,Desserts Point 1102,New Market,Desserts,710.0,4.1,453.0,Cafe,23.233584,77.408611
+1103,Mughlai Point 1103,New Market,Mughlai,420.0,3.7,32.0,Quick Bites,23.237534,77.407365
+1104,Chinese Point 1104,NEW MARKET,Chinese,300.0,4.5,10.0,Dine-in,23.240052,77.408713
+1105,Fast Food Point 1105,New Market,Fast Food,470.0,3.5,,Dine-in,23.244821,77.395889
+1106,North Indian Point 1106,New Market,"North Indian, Mughlai",320.0,3.8,97.0,Dine-in,23.230034,77.402463
+1107,South Indian Point 1107,New Market,South Indian,410.0,4.3,45.0,Cafe,23.235587,77.394161
+1108,Mughlai Point 1108,NEW MARKET,Mughlai,810.0,3.9,11.0,Dine-in,23.233797,77.407573
+1109,Desserts Point 1109,New Market,Desserts,770.0,3.7,74.0,Delivery Only,23.24344,77.394796
+1110,Fast Food Point 1110,New Market,Fast Food,790.0,4.7,131.0,Cafe,23.235408,77.396505
+1111,North Indian Point 1111,New Market,"North Indian, Mughlai",510.0,3.8,52.0,Delivery Only,23.235029,77.400382
+1112,North Indian Point 1112,New Market,North Indian,560.0,3.6,165.0,Delivery Only,23.232577,77.397056
+1113,Continental Point 1113,New Market,Continental,810.0,4.0,70.0,Dine-in,23.229867,77.405078
+1114,Desserts Point 1114,New Market,Desserts,470.0,3.8,205.0,Quick Bites,23.235545,77.394455
+1115,North Indian Point 1115,New Market,North Indian,430.0,3.8,163.0,Dine-in,23.227181,77.411388
+1116,Mughlai Point 1116,New Market,Mughlai,350.0,3.6,73.0,Dine-in,23.234347,77.406894
+1117,North Indian Point 1117,New Market,"North Indian, Mughlai",420.0,4.4,372.0,Quick Bites,23.23393,77.403195
+1118,North Indian Point 1118,New Market,North Indian,500.0,4.3,418.0,Delivery Only,23.247409,77.401326
+1119,Fast Food Point 1119,New Market,Fast Food,400.0,4.5,47.0,Quick Bites,23.237311,77.402885
+1120,South Indian Point 1120,New Market,South Indian,440.0,3.6,3.0,Delivery Only,23.237151,77.408955
+1121,Mughlai Point 1121,New Market,Mughlai,480.0,3.6,106.0,Dine-in,23.234655,77.396923
+1122,Chinese Point 1122,New Market,Chinese,610.0,3.5,43.0,Delivery Only,23.244317,77.402343
+1123,South Indian Point 1123,New Market,South Indian,670.0,3.7,86.0,Dine-in,23.235112,77.401991
+1124,Desserts Point 1124,New Market,Desserts,330.0,4.1,87.0,Dine-in,23.238583,77.403394
+1125,Desserts Point 1125,New Market,Desserts,560.0,4.0,85.0,Quick Bites,23.23205,77.405002
+1126,Italian Point 1126,New Market,Italian,430.0,3.9,116.0,Dine-in,23.235087,77.402255
+1127,Italian Point 1127,New Market,Italian,520.0,3.8,,Delivery Only,23.232418,77.400345
+1128,North Indian Point 1128,New Market,North Indian,460.0,3.6,256.0,Dine-in,23.236753,77.404524
+1129,Desserts Point 1129,New Market,Desserts,520.0,3.4,297.0,Delivery Only,23.242029,77.406382
+1130,Italian Point 1130,New Market,Italian,500.0,3.9,391.0,"Dine-in, Delivery",23.239778,77.402046
+1131,Continental Point 1131,New Market,Continental,530.0,3.4,358.0,Cafe,23.236043,77.399876
+1132,Street Food Point 1132,New Market,Street Food,660.0,3.8,220.0,Quick Bites,23.24283,77.397704
+1133,South Indian Point 1133,New Market,South Indian,510.0,3.7,41.0,Quick Bites,23.222024,77.408589
+1134,Street Food Point 1134,New Market,Street Food,670.0,3.1,219.0,Cafe,23.243391,77.391887
+1135,Mughlai Point 1135,New Market,Mughlai,530.0,4.3,48.0,Delivery Only,23.234574,77.393682
+1136,Chinese Point 1136,New Market,Chinese,810.0,3.6,49.0,Cafe,23.227109,77.390248
+1137,Desserts Point 1137,New Market,Desserts,400.0,4.2,21.0,Dine-in,23.231175,77.396193
+1138,Desserts Point 1138,New Market,Desserts,500.0,4.0,83.0,Dine-in,23.240578,77.391605
+1139,Mughlai Point 1139,New Market,Mughlai,600.0,4.0,772.0,"Dine-in, Delivery",23.244203,77.410527
+1140,South Indian Point 1140,New Market,"South Indian, Chinese",310.0,3.9,32.0,Dine-in,23.240292,77.407965
+1141,North Indian Point 1141,New Market,North Indian,510.0,3.3,128.0,Dine-in,23.245723,77.397376
+1142,Fast Food Point 1142,New Market,Fast Food,400.0,4.1,296.0,Delivery Only,23.223726,77.39553
+1143,South Indian Point 1143,New Market,South Indian,480.0,3.2,6.0,Quick Bites,23.240461,77.407302
+1144,Fast Food Point 1144,New Market,Fast Food,400.0,3.9,88.0,Dine-in,23.237001,77.411567
+1145,Desserts Point 1145,New Market,Desserts,440.0,4.0,325.0,Quick Bites,23.242645,77.401015
+1146,North Indian Point 1146,NEW MARKET,North Indian,720.0,4.2,142.0,Quick Bites,23.240744,77.407452
+1147,South Indian Point 1147,New Market,"South Indian, Chinese",600.0,4.1,210.0,Dine-in,23.23163,77.404366
+1148,Italian Point 1148,New Market,Italian,620.0,3.9,3.0,Dine-in,23.246604,77.402859
+1149,Italian Point 1149,New Market,Italian,410.0,3.7,13.0,"Dine-in, Delivery",23.229041,77.405278
+1150,Fast Food Point 1150,New Market,Fast Food,580.0,4.8,309.0,Dine-in,23.236921,77.398821
+1151,Continental Point 1151,New Market,Continental,460.0,4.3,36.0,Dine-in,23.238253,77.403251
+1152,Fast Food Point 1152,New Market,Fast Food,480.0,3.7,197.0,Cafe,23.233027,77.400551
+1153,Mughlai Point 1153,New Market,Mughlai,740.0,3.6,139.0,Dine-in,23.234505,77.407561
+1154,South Indian Point 1154,New Market,South Indian,430.0,4.2,3.0,Dine-in,23.229821,77.399734
+1155,Cafe Point 1155,Arera Colony,Cafe,380.0,3.9,64.0,Dine-in,23.216991,77.450563
+1156,Street Food Point 1156,Arera Colony,Street Food,590.0,4.5,671.0,Quick Bites,23.228746,77.446235
+1157,North Indian Point 1157,ARERA COLONY,North Indian,660.0,,183.0,Quick Bites,23.234329,77.450906
+1158,Cafe Point 1158,Arera Colony,Cafe,640.0,,37.0,Delivery Only,23.229544,77.437984
+1159,Italian Point 1159,Arera Colony,Italian,550.0,3.3,3.0,Cafe,23.226471,77.441466
+1160,Cafe Point 1160,Arera Colony,Cafe,710.0,4.6,279.0,Quick Bites,23.230139,77.446976
+1161,Pizza Point 1161,Arera Colony,Pizza,560.0,4.1,116.0,Dine-in,23.224875,77.437217
+1162,Cafe Point 1162,Arera Colony,Cafe,540.0,4.5,75.0,Delivery Only,23.230433,77.44564
+1163,South Indian Point 1163,Arera Colony,South Indian,540.0,3.9,18.0,Dine-in,23.225763,77.447182
+1164,Chinese Point 1164,ARERA COLONY,Chinese,780.0,4.7,71.0,Quick Bites,23.232091,77.445256
+1165,Pizza Point 1165,Arera Colony,Pizza,560.0,5.0,231.0,Delivery Only,23.223895,77.450891
+1166,Street Food Point 1166,ARERA COLONY,Street Food,800.0,3.9,150.0,Quick Bites,23.218311,77.438724
+1167,Italian Point 1167,Arera Colony,Italian,670.0,4.6,134.0,Dine-in,23.216633,77.449091
+1168,Fast Food Point 1168,Arera Colony,Fast Food,540.0,5.0,18.0,Cafe,23.222956,77.431888
+1169,Pizza Point 1169,ARERA COLONY,Pizza,650.0,4.4,253.0,Delivery Only,23.229743,77.446509
+1170,Street Food Point 1170,ARERA COLONY,Street Food,970.0,4.2,131.0,Dine-in,23.223868,77.452585
+1171,Cafe Point 1171,Arera Colony,Cafe,400.0,3.9,148.0,Dine-in,23.220465,77.428191
+1172,Pizza Point 1172,Arera Colony,Pizza,540.0,4.3,278.0,Quick Bites,23.221198,77.43787
+1173,Chinese Point 1173,Arera Colony,Chinese,600.0,4.6,55.0,Delivery Only,23.220386,77.443553
+1174,Fast Food Point 1174,Arera Colony,Fast Food,440.0,4.5,98.0,Cafe,23.231146,77.437652
+1175,South Indian Point 1175,Arera Colony,"South Indian, Chinese",410.0,4.0,13.0,Dine-in,23.219178,77.444445
+1176,Street Food Point 1176,Arera Colony,Street Food,860.0,3.6,457.0,Dine-in,23.229582,77.449235
+1177,Cafe Point 1177,Arera Colony,Cafe,750.0,4.1,,Dine-in,23.222539,77.438594
+1178,Mughlai Point 1178,ARERA COLONY,Mughlai,610.0,3.8,452.0,Dine-in,23.228896,77.441416
+1179,South Indian Point 1179,ARERA COLONY,"South Indian, Chinese",610.0,3.3,6.0,Dine-in,23.23633,77.440621
+1180,South Indian Point 1180,Arera Colony,South Indian,610.0,4.3,53.0,Delivery Only,23.219273,77.44432
+1181,Italian Point 1181,Arera Colony,Italian,490.0,4.4,209.0,Dine-in,23.220175,77.444803
+1182,South Indian Point 1182,Arera Colony,South Indian,700.0,3.6,595.0,Cafe,23.23892,77.441554
+1183,Chinese Point 1183,Arera Colony,Chinese,620.0,4.5,5.0,Cafe,23.225584,77.44641
+1184,Italian Point 1184,Arera Colony,Italian,700.0,4.8,88.0,"Dine-in, Delivery",23.230531,77.440386
+1185,Pizza Point 1185,Arera Colony,Pizza,640.0,4.7,268.0,Cafe,23.229909,77.441067
+1186,Mughlai Point 1186,Arera Colony,Mughlai,560.0,4.4,383.0,Dine-in,23.223462,77.441993
+1187,North Indian Point 1187,Arera Colony,North Indian,470.0,3.5,76.0,Dine-in,23.237773,77.448572
+1188,South Indian Point 1188,Arera Colony,South Indian,340.0,4.8,3.0,Delivery Only,23.231038,77.451104
+1189,Italian Point 1189,ARERA COLONY,Italian,330.0,3.8,326.0,Delivery Only,23.216163,77.432028
+1190,Bakery Point 1190,Arera Colony,Bakery,720.0,5.0,200.0,Quick Bites,23.222984,77.444253
+1191,Pizza Point 1191,Arera Colony,Pizza,580.0,4.3,19.0,Dine-in,23.218568,77.435278
+1192,Pizza Point 1192,Arera Colony,Pizza,620.0,4.7,74.0,Cafe,23.226397,77.441502
+1193,South Indian Point 1193,Arera Colony,"South Indian, Chinese",610.0,4.6,26.0,Cafe,23.221013,77.436527
+1194,Pizza Point 1194,ARERA COLONY,Pizza,530.0,4.3,461.0,Delivery Only,23.225843,77.450085
+1195,Bakery Point 1195,Arera Colony,Bakery,620.0,3.9,509.0,Delivery Only,23.239776,77.444378
+1196,Street Food Point 1196,Arera Colony,Street Food,670.0,4.6,37.0,Quick Bites,23.222848,77.446408
+1197,Fast Food Point 1197,Arera Colony,Fast Food,690.0,3.8,52.0,Quick Bites,23.230673,77.445319
+1198,North Indian Point 1198,Arera Colony,North Indian,530.0,4.3,101.0,Dine-in,23.228303,77.444383
+1199,Fast Food Point 1199,Arera Colony,Fast Food,580.0,,4.0,Delivery Only,23.215278,77.443507
+1200,Italian Point 1200,Arera Colony,Italian,780.0,3.4,100.0,Dine-in,23.234534,77.447438
+1201,South Indian Point 1201,Arera Colony,South Indian,380.0,3.3,182.0,"Dine-in, Delivery",23.227914,77.45167
+1202,Mughlai Point 1202,Arera Colony,Mughlai,550.0,4.0,15.0,Delivery Only,23.214377,77.434381
+1203,Italian Point 1203,Arera Colony,Italian,740.0,3.5,87.0,Cafe,23.225677,77.438289
+1204,South Indian Point 1204,Arera Colony,"South Indian, Chinese",680.0,3.5,,Dine-in,23.22867,77.453579
+1205,South Indian Point 1205,Arera Colony,"South Indian, Chinese",570.0,4.8,12.0,"Dine-in, Delivery",23.227733,77.436376
+1206,Street Food Point 1206,Arera Colony,Street Food,620.0,3.5,15.0,Quick Bites,23.22438,77.444202
+1207,Cafe Point 1207,Arera Colony,Cafe,490.0,4.0,624.0,"Dine-in, Delivery",23.224938,77.44658
+1208,Italian Point 1208,Arera Colony,Italian,610.0,4.6,192.0,Cafe,23.226288,77.447912
+1209,Pizza Point 1209,ARERA COLONY,Pizza,450.0,4.1,11.0,Dine-in,23.219784,77.433913
+1210,South Indian Point 1210,Kolar Road,"South Indian, Chinese",400.0,4.0,838.0,Dine-in,23.16291,77.418169
+1211,Chinese Point 1211,Kolar Road,Chinese,660.0,4.0,190.0,Quick Bites,23.181411,77.421598
+1212,Fast Food Point 1212,Kolar Road,Fast Food,340.0,3.6,79.0,Dine-in,23.182274,77.418721
+1213,Pizza Point 1213,Kolar Road,Pizza,310.0,4.8,76.0,Delivery Only,23.174098,77.421178
+1214,South Indian Point 1214,Kolar Road,"South Indian, Chinese",100.0,3.7,25.0,Dine-in,23.183705,77.397669
+1215,North Indian Point 1215,Kolar Road,"North Indian, Mughlai",390.0,3.7,235.0,Dine-in,23.16067,77.41976
+1216,Fast Food Point 1216,Kolar Road,Fast Food,430.0,3.4,35.0,Cafe,23.176719,77.426944
+1217,Mughlai Point 1217,Kolar Road,Mughlai,420.0,3.6,628.0,Dine-in,23.173381,77.414637
+1218,Street Food Point 1218,Kolar Road,Street Food,510.0,4.3,185.0,Quick Bites,23.168794,77.423475
+1219,South Indian Point 1219,Kolar Road,"South Indian, Chinese",460.0,4.6,109.0,Quick Bites,23.169799,77.416651
+1220,South Indian Point 1220,KOLAR ROAD,"South Indian, Chinese",260.0,3.0,224.0,Dine-in,23.176604,77.411721
+1221,Street Food Point 1221,Kolar Road,Street Food,450.0,4.2,207.0,Delivery Only,23.172035,77.417814
+1222,Cafe Point 1222,Kolar Road,Cafe,160.0,4.5,360.0,Dine-in,23.182394,77.41057
+1223,Chinese Point 1223,Kolar Road,Chinese,450.0,4.2,351.0,Cafe,23.173986,77.424239
+1224,Chinese Point 1224,KOLAR ROAD,Chinese,330.0,4.4,55.0,Quick Bites,23.182854,77.413737
+1225,Biryani Point 1225,Kolar Road,Biryani,400.0,4.2,88.0,Delivery Only,23.174157,77.41901
+1226,Pizza Point 1226,KOLAR ROAD,Pizza,260.0,3.7,213.0,Dine-in,23.182758,77.425367
+1227,Bakery Point 1227,Kolar Road,Bakery,390.0,,5.0,Cafe,23.169917,77.41217
+1228,North Indian Point 1228,Kolar Road,"North Indian, Mughlai",540.0,3.4,159.0,Dine-in,23.185464,77.404781
+1229,Pizza Point 1229,KOLAR ROAD,Pizza,300.0,3.6,112.0,Dine-in,23.181643,77.425867
+1230,Bakery Point 1230,Kolar Road,Bakery,250.0,3.5,19.0,Cafe,23.180735,77.43099
+1231,Biryani Point 1231,Kolar Road,Biryani,320.0,4.1,682.0,Delivery Only,23.178246,77.422977
+1232,Pizza Point 1232,Kolar Road,Pizza,270.0,3.8,7.0,Quick Bites,23.174431,77.410312
+1233,Biryani Point 1233,Kolar Road,Biryani,190.0,2.9,118.0,Dine-in,23.179263,77.421075
+1234,Chinese Point 1234,Kolar Road,Chinese,360.0,3.7,773.0,Quick Bites,23.176997,77.419695
+1235,Street Food Point 1235,Kolar Road,Street Food,370.0,4.3,343.0,Delivery Only,23.184749,77.413204
+1236,Fast Food Point 1236,Kolar Road,Fast Food,440.0,3.0,168.0,Dine-in,23.182876,77.421467
+1237,Italian Point 1237,Kolar Road,Italian,400.0,3.1,244.0,Dine-in,23.182821,77.423113
+1238,Cafe Point 1238,Kolar Road,Cafe,300.0,3.8,26.0,Delivery Only,23.176928,77.424105
+1239,North Indian Point 1239,Kolar Road,"North Indian, Mughlai",420.0,3.2,230.0,Cafe,23.185728,77.415463
+1240,Cafe Point 1240,Kolar Road,Cafe,430.0,3.1,177.0,Delivery Only,23.172078,77.42692
+1241,Chinese Point 1241,Kolar Road,Chinese,600.0,4.8,383.0,Dine-in,23.173291,77.42189
+1242,Mughlai Point 1242,Kolar Road,Mughlai,390.0,3.9,65.0,Quick Bites,23.179389,77.39789
+1243,Chinese Point 1243,Kolar Road,Chinese,370.0,3.3,,Quick Bites,23.167807,77.426743
+1244,Biryani Point 1244,Kolar Road,Biryani,600.0,3.4,3.0,Dine-in,23.175503,77.410915
+1245,Mughlai Point 1245,Kolar Road,Mughlai,520.0,3.6,110.0,Dine-in,23.187253,77.430037
+1246,Fast Food Point 1246,Kolar Road,Fast Food,650.0,4.2,202.0,Delivery Only,23.172046,77.420315
+1247,South Indian Point 1247,Kolar Road,"South Indian, Chinese",530.0,4.0,695.0,Cafe,23.161359,77.422806
+1248,Fast Food Point 1248,Kolar Road,Fast Food,350.0,3.3,81.0,Dine-in,23.182639,77.423293
+1249,Bakery Point 1249,Kolar Road,Bakery,290.0,3.5,151.0,Cafe,23.176641,77.412243
+1250,South Indian Point 1250,Kolar Road,"South Indian, Chinese",360.0,4.1,150.0,Dine-in,23.169535,77.410953
+1251,Italian Point 1251,Kolar Road,Italian,340.0,4.0,125.0,Cafe,23.1745,77.410195
+1252,South Indian Point 1252,Kolar Road,"South Indian, Chinese",230.0,2.6,63.0,Cafe,23.175079,77.418851
+1253,Continental Point 1253,Kolar Road,Continental,370.0,3.3,361.0,"Dine-in, Delivery",23.172142,77.412645
+1254,Biryani Point 1254,Kolar Road,Biryani,440.0,3.6,44.0,Dine-in,23.175119,77.422285
+1255,Fast Food Point 1255,Kolar Road,Fast Food,420.0,3.6,7.0,Quick Bites,23.17861,77.411214
+1256,Fast Food Point 1256,Kolar Road,Fast Food,190.0,3.3,324.0,Cafe,23.171621,77.418829
+1257,Street Food Point 1257,Kolar Road,Street Food,370.0,4.1,306.0,Dine-in,23.182766,77.410474
+1258,Continental Point 1258,Kolar Road,Continental,440.0,,84.0,Quick Bites,23.173061,77.417015
+1259,Italian Point 1259,Kolar Road,Italian,460.0,4.5,753.0,Quick Bites,23.176227,77.418914
+1260,Biryani Point 1260,Kolar Road,Biryani,450.0,4.4,16.0,Quick Bites,23.171428,77.416694
+1261,Mughlai Point 1261,Kolar Road,Mughlai,270.0,4.0,17.0,Cafe,23.173735,77.418443
+1262,Mughlai Point 1262,Kolar Road,Mughlai,570.0,3.7,98.0,Cafe,23.174124,77.413205
+1263,Biryani Point 1263,Kolar Road,Biryani,340.0,3.3,201.0,Dine-in,23.180146,77.412976
+1264,Street Food Point 1264,Kolar Road,Street Food,340.0,3.4,430.0,"Dine-in, Delivery",23.177634,77.413585
+1265,Biryani Point 1265,Kolar Road,Biryani,410.0,4.1,119.0,Dine-in,23.164776,77.411775
+1266,North Indian Point 1266,Kolar Road,"North Indian, Mughlai",380.0,3.3,31.0,Delivery Only,23.183515,77.413991
+1267,Street Food Point 1267,Kolar Road,Street Food,620.0,4.1,283.0,Delivery Only,23.190119,77.407018
+1268,North Indian Point 1268,Kolar Road,North Indian,450.0,3.3,62.0,Dine-in,23.174721,77.414906
+1269,Bakery Point 1269,Kolar Road,Bakery,440.0,4.0,28.0,Cafe,23.180041,77.414745
+1270,Biryani Point 1270,Hoshangabad Road,Biryani,590.0,4.8,263.0,Dine-in,23.19176,77.45455
+1271,Mughlai Point 1271,HOSHANGABAD ROAD,Mughlai,300.0,3.4,364.0,Cafe,23.188178,77.443268
+1272,Biryani Point 1272,Hoshangabad Road,Biryani,430.0,4.3,82.0,Quick Bites,23.190419,77.461252
+1273,Pizza Point 1273,Hoshangabad Road,Pizza,400.0,,14.0,Dine-in,23.187649,77.449466
+1274,Mughlai Point 1274,Hoshangabad Road,Mughlai,640.0,3.7,165.0,Cafe,23.192576,77.457295
+1275,Italian Point 1275,Hoshangabad Road,Italian,390.0,3.9,63.0,Dine-in,23.1917,77.453447
+1276,Bakery Point 1276,HOSHANGABAD ROAD,Bakery,520.0,3.6,50.0,Cafe,23.178383,77.455755
+1277,Pizza Point 1277,Hoshangabad Road,Pizza,570.0,3.3,390.0,Cafe,23.193808,77.461658
+1278,Street Food Point 1278,Hoshangabad Road,Street Food,500.0,3.7,176.0,Dine-in,23.180635,77.446432
+1279,Bakery Point 1279,Hoshangabad Road,Bakery,380.0,3.3,19.0,"Dine-in, Delivery",23.188875,77.449345
+1280,Bakery Point 1280,Hoshangabad Road,Bakery,420.0,4.0,332.0,"Dine-in, Delivery",23.193245,77.460309
+1281,Continental Point 1281,Hoshangabad Road,Continental,570.0,4.6,196.0,Dine-in,23.192204,77.466029
+1282,Italian Point 1282,Hoshangabad Road,Italian,420.0,3.7,3.0,Dine-in,23.194472,77.449685
+1283,Biryani Point 1283,Hoshangabad Road,Biryani,370.0,3.9,346.0,Cafe,23.195415,77.456287
+1284,Bakery Point 1284,Hoshangabad Road,Bakery,540.0,,5.0,Dine-in,23.19212,77.463359
+1285,Pizza Point 1285,Hoshangabad Road,Pizza,300.0,4.1,43.0,Cafe,23.18692,77.455166
+1286,Continental Point 1286,Hoshangabad Road,Continental,390.0,3.9,403.0,Dine-in,23.187906,77.452869
+1287,Bakery Point 1287,Hoshangabad Road,Bakery,440.0,4.1,270.0,Dine-in,23.184207,77.455181
+1288,Biryani Point 1288,Hoshangabad Road,Biryani,420.0,2.8,128.0,Dine-in,23.192119,77.454881
+1289,Biryani Point 1289,Hoshangabad Road,Biryani,380.0,3.2,302.0,Dine-in,23.186329,77.454778
+1290,Pizza Point 1290,Hoshangabad Road,Pizza,400.0,3.5,537.0,Delivery Only,23.174895,77.4463
+1291,Pizza Point 1291,Hoshangabad Road,Pizza,750.0,3.5,116.0,Dine-in,23.188145,77.450487
+1292,South Indian Point 1292,Hoshangabad Road,"South Indian, Chinese",490.0,4.3,133.0,Dine-in,23.194976,77.451509
+1293,South Indian Point 1293,Hoshangabad Road,"South Indian, Chinese",550.0,3.6,116.0,Delivery Only,23.189889,77.461457
+1294,Bakery Point 1294,Hoshangabad Road,Bakery,400.0,3.5,76.0,Dine-in,23.191603,77.458052
+1295,Street Food Point 1295,Hoshangabad Road,Street Food,260.0,,309.0,"Dine-in, Delivery",23.194127,77.457518
+1296,Pizza Point 1296,Hoshangabad Road,Pizza,400.0,4.0,189.0,Delivery Only,23.184671,77.453159
+1297,South Indian Point 1297,Hoshangabad Road,South Indian,630.0,3.6,11.0,Dine-in,23.186842,77.464035
+1298,South Indian Point 1298,Hoshangabad Road,South Indian,610.0,4.3,406.0,Delivery Only,23.188192,77.453096
+1299,Bakery Point 1299,HOSHANGABAD ROAD,Bakery,610.0,4.1,132.0,Delivery Only,23.179817,77.451127
+1300,Chinese Point 1300,Hoshangabad Road,Chinese,770.0,3.6,6.0,Quick Bites,23.188952,77.44609
+1301,Street Food Point 1301,Hoshangabad Road,Street Food,580.0,3.7,81.0,Delivery Only,23.191574,77.461307
+1302,Continental Point 1302,Hoshangabad Road,Continental,380.0,3.3,83.0,Dine-in,23.194761,77.444509
+1303,Pizza Point 1303,Hoshangabad Road,Pizza,610.0,3.1,164.0,Delivery Only,23.182399,77.455266
+1304,Desserts Point 1304,Hoshangabad Road,Desserts,400.0,3.9,236.0,Dine-in,23.175903,77.457007
+1305,Chinese Point 1305,Hoshangabad Road,Chinese,500.0,4.3,19.0,Delivery Only,23.191631,77.461949
+1306,Biryani Point 1306,Hoshangabad Road,Biryani,340.0,3.9,30.0,Delivery Only,23.190033,77.452146
+1307,Mughlai Point 1307,HOSHANGABAD ROAD,Mughlai,440.0,4.0,6.0,Quick Bites,23.179396,77.446294
+1308,South Indian Point 1308,Hoshangabad Road,South Indian,350.0,3.6,103.0,Quick Bites,23.194182,77.452997
+1309,South Indian Point 1309,Hoshangabad Road,"South Indian, Chinese",590.0,3.9,699.0,"Dine-in, Delivery",23.180762,77.446082
+1310,Italian Point 1310,Shahpura,Italian,320.0,4.0,122.0,Dine-in,23.201025,77.442561
+1311,Bakery Point 1311,Shahpura,Bakery,460.0,3.3,1163.0,Delivery Only,23.201751,77.440397
+1312,South Indian Point 1312,Shahpura,"South Indian, Chinese",660.0,4.3,,Dine-in,23.20273,77.439565
+1313,Italian Point 1313,Shahpura,Italian,620.0,4.4,82.0,Dine-in,23.201961,77.444774
+1314,South Indian Point 1314,Shahpura,South Indian,440.0,3.6,98.0,Quick Bites,23.199252,77.427964
+1315,Chinese Point 1315,Shahpura,Chinese,420.0,4.0,337.0,Dine-in,23.194566,77.431077
+1316,Street Food Point 1316,Shahpura,Street Food,350.0,4.3,133.0,Dine-in,23.203218,77.436842
+1317,Mughlai Point 1317,Shahpura,Mughlai,160.0,3.1,123.0,Quick Bites,23.200978,77.434954
+1318,Cafe Point 1318,Shahpura,Cafe,250.0,4.2,49.0,Dine-in,23.204336,77.429826
+1319,Italian Point 1319,Shahpura,Italian,690.0,4.0,176.0,Quick Bites,23.194634,77.430896
+1320,Desserts Point 1320,Shahpura,Desserts,360.0,4.1,3.0,Dine-in,23.196317,77.436136
+1321,Biryani Point 1321,Shahpura,Biryani,480.0,4.0,369.0,Delivery Only,23.199841,77.429709
+1322,Cafe Point 1322,Shahpura,Cafe,400.0,3.5,78.0,Dine-in,23.212657,77.439708
+1323,Biryani Point 1323,Shahpura,Biryani,630.0,4.1,3.0,Delivery Only,23.19722,77.433683
+1324,Italian Point 1324,Shahpura,Italian,590.0,3.8,200.0,Dine-in,23.205888,77.442414
+1325,Chinese Point 1325,Shahpura,Chinese,470.0,3.7,80.0,Quick Bites,23.204977,77.433837
+1326,Street Food Point 1326,Shahpura,Street Food,390.0,3.0,32.0,Dine-in,23.208887,77.432129
+1327,South Indian Point 1327,Shahpura,South Indian,490.0,3.5,299.0,Delivery Only,23.196107,77.436135
+1328,Mughlai Point 1328,Shahpura,Mughlai,290.0,4.1,220.0,Dine-in,23.203143,77.424571
+1329,Bakery Point 1329,Shahpura,Bakery,340.0,4.4,32.0,Dine-in,23.196855,77.435914
+1330,South Indian Point 1330,Shahpura,South Indian,320.0,4.2,3.0,Cafe,23.204163,77.444576
+1331,Cafe Point 1331,Shahpura,Cafe,440.0,4.2,112.0,Dine-in,23.194849,77.441754
+1332,North Indian Point 1332,SHAHPURA,North Indian,390.0,3.5,47.0,Quick Bites,23.205151,77.435908
+1333,North Indian Point 1333,Shahpura,"North Indian, Mughlai",410.0,,,"Dine-in, Delivery",23.201592,77.431503
+1334,North Indian Point 1334,Shahpura,"North Indian, Mughlai",130.0,3.7,160.0,Cafe,23.197513,77.431348
+1335,North Indian Point 1335,Shahpura,North Indian,400.0,3.9,54.0,"Dine-in, Delivery",23.193668,77.441351
+1336,South Indian Point 1336,Shahpura,South Indian,440.0,3.7,163.0,Dine-in,23.185449,77.434819
+1337,Biryani Point 1337,Shahpura,Biryani,410.0,4.2,21.0,Dine-in,23.207411,77.433079
+1338,North Indian Point 1338,Shahpura,North Indian,370.0,4.0,183.0,Cafe,23.206897,77.438439
+1339,Biryani Point 1339,Shahpura,Biryani,500.0,3.7,21.0,Dine-in,23.192864,77.444856
+1340,Italian Point 1340,Shahpura,Italian,310.0,4.1,383.0,Dine-in,23.206013,77.438103
+1341,South Indian Point 1341,Shahpura,South Indian,450.0,4.4,19.0,Dine-in,23.190848,77.428197
+1342,Desserts Point 1342,Shahpura,Desserts,390.0,,60.0,Quick Bites,23.205484,77.429309
+1343,Desserts Point 1343,Shahpura,Desserts,590.0,3.6,93.0,Delivery Only,23.198574,77.436153
+1344,Mughlai Point 1344,Shahpura,Mughlai,540.0,3.5,109.0,Delivery Only,23.210627,77.446026
+1345,South Indian Point 1345,Bittan Market,"South Indian, Chinese",520.0,4.1,489.0,Delivery Only,23.226945,77.436969
+1346,Biryani Point 1346,Bittan Market,Biryani,480.0,4.0,563.0,Cafe,23.231975,77.421803
+1347,Chinese Point 1347,Bittan Market,Chinese,580.0,4.0,322.0,Delivery Only,23.229954,77.424782
+1348,Chinese Point 1348,Bittan Market,Chinese,320.0,4.5,217.0,Quick Bites,23.227092,77.429499
+1349,South Indian Point 1349,Bittan Market,"South Indian, Chinese",520.0,4.6,12.0,Cafe,23.227971,77.431638
+1350,Cafe Point 1350,Bittan Market,Cafe,280.0,3.6,221.0,Quick Bites,23.228646,77.429471
+1351,Desserts Point 1351,Bittan Market,Desserts,320.0,4.0,104.0,Dine-in,23.219456,77.4254
+1352,South Indian Point 1352,Bittan Market,South Indian,430.0,4.1,,"Dine-in, Delivery",23.228288,77.428991
+1353,Pizza Point 1353,Bittan Market,Pizza,430.0,3.3,125.0,Dine-in,23.231211,77.431556
+1354,South Indian Point 1354,Bittan Market,"South Indian, Chinese",640.0,3.5,75.0,"Dine-in, Delivery",23.2343,77.425093
+1355,Chinese Point 1355,Bittan Market,Chinese,390.0,4.3,48.0,Cafe,23.229393,77.419781
+1356,Italian Point 1356,Bittan Market,Italian,480.0,4.5,3.0,Cafe,23.233367,77.4143
+1357,Chinese Point 1357,Bittan Market,Chinese,420.0,4.1,126.0,Dine-in,23.224656,77.418259
+1358,Desserts Point 1358,BITTAN MARKET,Desserts,900.0,3.3,93.0,Dine-in,23.229485,77.427902
+1359,South Indian Point 1359,Bittan Market,"South Indian, Chinese",490.0,4.1,78.0,"Dine-in, Delivery",23.235468,77.415503
+1360,Italian Point 1360,Bittan Market,Italian,620.0,3.8,377.0,Quick Bites,23.228086,77.421276
+1361,Fast Food Point 1361,Bittan Market,Fast Food,430.0,4.2,537.0,Cafe,23.216399,77.437133
+1362,Pizza Point 1362,Bittan Market,Pizza,590.0,3.7,24.0,Quick Bites,23.236466,77.424568
+1363,Cafe Point 1363,BITTAN MARKET,Cafe,440.0,2.5,24.0,Dine-in,23.232477,77.41725
+1364,Italian Point 1364,Bittan Market,Italian,490.0,3.8,73.0,Quick Bites,23.212375,77.428194
+1365,South Indian Point 1365,Bittan Market,"South Indian, Chinese",530.0,4.1,70.0,Cafe,23.234351,77.424118
+1366,South Indian Point 1366,Bittan Market,South Indian,130.0,4.4,8.0,Dine-in,23.232141,77.41165
+1367,Desserts Point 1367,Bittan Market,Desserts,390.0,3.5,54.0,Quick Bites,23.234642,77.421556
+1368,Italian Point 1368,Bittan Market,Italian,350.0,4.6,282.0,Dine-in,23.235165,77.421113
+1369,Chinese Point 1369,Bittan Market,Chinese,420.0,4.1,81.0,"Dine-in, Delivery",23.21974,77.424215
+1370,Chinese Point 1370,Bittan Market,Chinese,510.0,4.5,31.0,Dine-in,23.2288,77.416505
+1371,Street Food Point 1371,Bittan Market,Street Food,570.0,,94.0,Delivery Only,23.234312,77.421012
+1372,Bakery Point 1372,Bittan Market,Bakery,430.0,4.0,123.0,Dine-in,23.227708,77.429692
+1373,Mughlai Point 1373,Bittan Market,Mughlai,440.0,3.7,16.0,Quick Bites,23.234525,77.432545
+1374,Cafe Point 1374,Bittan Market,Cafe,430.0,4.2,294.0,Dine-in,23.231851,77.420317
+1375,Fast Food Point 1375,Habibganj,Fast Food,470.0,4.1,282.0,"Dine-in, Delivery",23.219893,77.435858
+1376,Fast Food Point 1376,Habibganj,Fast Food,630.0,4.2,143.0,Delivery Only,23.21833,77.43407
+1377,Italian Point 1377,Habibganj,Italian,400.0,4.0,555.0,"Dine-in, Delivery",23.231523,77.436182
+1378,Bakery Point 1378,Habibganj,Bakery,590.0,4.4,185.0,Quick Bites,23.23536,77.441702
+1379,South Indian Point 1379,Habibganj,South Indian,600.0,3.5,125.0,Quick Bites,23.229418,77.434161
+1380,Fast Food Point 1380,Habibganj,Fast Food,400.0,3.6,66.0,Quick Bites,23.235054,77.436887
+1381,Bakery Point 1381,Habibganj,Bakery,350.0,4.2,79.0,Dine-in,23.222301,77.445415
+1382,Pizza Point 1382,Habibganj,Pizza,500.0,3.8,468.0,Cafe,23.225646,77.44004
+1383,Desserts Point 1383,Habibganj,Desserts,600.0,4.3,167.0,Dine-in,23.225958,77.427989
+1384,Street Food Point 1384,Habibganj,Street Food,360.0,4.0,609.0,"Dine-in, Delivery",23.220974,77.439436
+1385,South Indian Point 1385,HABIBGANJ,South Indian,360.0,4.1,130.0,Dine-in,23.228499,77.429302
+1386,Continental Point 1386,Habibganj,Continental,410.0,3.6,164.0,Dine-in,23.221885,77.440069
+1387,Italian Point 1387,Habibganj,Italian,730.0,3.7,98.0,Delivery Only,23.236139,77.444082
+1388,South Indian Point 1388,Habibganj,"South Indian, Chinese",330.0,4.4,59.0,Dine-in,23.241932,77.432135
+1389,Fast Food Point 1389,HABIBGANJ,Fast Food,350.0,4.6,10.0,Dine-in,23.219813,77.441086
+1390,Pizza Point 1390,Habibganj,Pizza,590.0,4.0,86.0,Delivery Only,23.224012,77.442186
+1391,Bakery Point 1391,Habibganj,Bakery,520.0,4.8,281.0,Dine-in,23.230899,77.439138
+1392,Mughlai Point 1392,Habibganj,Mughlai,330.0,3.8,93.0,Dine-in,23.240792,77.441239
+1393,Street Food Point 1393,Habibganj,Street Food,410.0,4.3,193.0,Quick Bites,23.224297,77.433857
+1394,Pizza Point 1394,Habibganj,Pizza,410.0,3.7,10.0,Dine-in,23.231762,77.429903
+1395,Bakery Point 1395,Habibganj,Bakery,310.0,4.5,78.0,Quick Bites,23.220597,77.439241
+1396,Biryani Point 1396,Habibganj,Biryani,690.0,4.3,245.0,Dine-in,23.2331,77.436744
+1397,South Indian Point 1397,Habibganj,"South Indian, Chinese",650.0,4.9,66.0,Quick Bites,23.226478,77.446176
+1398,Biryani Point 1398,Habibganj,Biryani,560.0,4.4,334.0,Dine-in,23.23223,77.439105
+1399,Desserts Point 1399,Habibganj,Desserts,460.0,,3.0,Delivery Only,23.224189,77.423419
+1400,Mughlai Point 1400,Habibganj,Mughlai,640.0,3.6,3.0,Dine-in,23.227326,77.436321
+1401,Desserts Point 1401,Habibganj,Desserts,610.0,4.1,298.0,Dine-in,23.228375,77.442679
+1402,North Indian Point 1402,Habibganj,"North Indian, Mughlai",330.0,4.1,240.0,Quick Bites,23.224992,77.444033
+1403,South Indian Point 1403,Habibganj,South Indian,380.0,3.5,104.0,Dine-in,23.232827,77.43628
+1404,South Indian Point 1404,Habibganj,South Indian,560.0,3.1,212.0,Quick Bites,23.231521,77.441641
+1405,Street Food Point 1405,HABIBGANJ,Street Food,770.0,3.5,26.0,Dine-in,23.224398,77.446866
+1406,Street Food Point 1406,Habibganj,Street Food,190.0,3.8,221.0,Cafe,23.229673,77.448468
+1407,South Indian Point 1407,Habibganj,"South Indian, Chinese",490.0,4.2,78.0,Delivery Only,23.227471,77.435975
+1408,Italian Point 1408,HABIBGANJ,Italian,410.0,3.8,45.0,Dine-in,23.231692,77.447336
+1409,Fast Food Point 1409,Habibganj,Fast Food,520.0,4.1,245.0,Delivery Only,23.235516,77.444331
+1410,Continental Point 1410,Habibganj,Continental,520.0,3.5,79.0,Delivery Only,23.228747,77.449589
+1411,Fast Food Point 1411,HABIBGANJ,Fast Food,510.0,4.3,,Dine-in,23.234151,77.436592
+1412,Fast Food Point 1412,Habibganj,Fast Food,520.0,3.4,79.0,Delivery Only,23.231513,77.443183
+1413,North Indian Point 1413,Habibganj,"North Indian, Mughlai",630.0,3.9,42.0,Dine-in,23.236467,77.438792
+1414,Italian Point 1414,Habibganj,Italian,560.0,4.1,117.0,Dine-in,23.235265,77.456731
+1415,Cafe Point 1415,Habibganj,Cafe,480.0,4.5,127.0,Dine-in,23.236425,77.435256
+1416,Continental Point 1416,Habibganj,Continental,510.0,,11.0,Delivery Only,23.232431,77.433507
+1417,Bakery Point 1417,Habibganj,Bakery,540.0,4.5,766.0,Dine-in,23.227231,77.446077
+1418,Biryani Point 1418,Habibganj,Biryani,390.0,3.7,68.0,Dine-in,23.225372,77.424767
+1419,Cafe Point 1419,HABIBGANJ,Cafe,630.0,4.5,238.0,Dine-in,23.230894,77.439834
+1420,Fast Food Point 1420,Bagh Sewania,Fast Food,310.0,4.1,26.0,Dine-in,23.155194,77.479039
+1421,Continental Point 1421,Bagh Sewania,Continental,150.0,4.0,85.0,Quick Bites,23.163248,77.47865
+1422,Cafe Point 1422,Bagh Sewania,Cafe,390.0,3.6,134.0,Cafe,23.155508,77.459799
+1423,Pizza Point 1423,Bagh Sewania,Pizza,200.0,4.1,156.0,Dine-in,23.157777,77.461567
+1424,Chinese Point 1424,Bagh Sewania,Chinese,300.0,3.9,34.0,Delivery Only,23.159005,77.46351
+1425,Cafe Point 1425,BAGH SEWANIA,Cafe,370.0,3.5,84.0,Delivery Only,23.167919,77.474363
+1426,Fast Food Point 1426,Bagh Sewania,Fast Food,320.0,2.9,216.0,Cafe,23.162779,77.461797
+1427,Mughlai Point 1427,Bagh Sewania,Mughlai,400.0,3.0,217.0,Delivery Only,23.164436,77.474898
+1428,Cafe Point 1428,Bagh Sewania,Cafe,250.0,3.3,88.0,Dine-in,23.158004,77.472949
+1429,Cafe Point 1429,Bagh Sewania,Cafe,240.0,3.5,166.0,Dine-in,23.160408,77.461413
+1430,Street Food Point 1430,Bagh Sewania,Street Food,250.0,4.2,195.0,Quick Bites,23.162816,77.460787
+1431,South Indian Point 1431,BAGH SEWANIA,South Indian,390.0,3.7,313.0,Delivery Only,23.149451,77.473831
+1432,Italian Point 1432,Ayodhya Bypass,Italian,500.0,4.1,64.0,Quick Bites,23.251428,77.47712
+1433,Pizza Point 1433,Ayodhya Bypass,Pizza,590.0,4.0,152.0,Dine-in,23.253076,77.469795
+1434,Biryani Point 1434,Ayodhya Bypass,Biryani,370.0,4.1,150.0,Quick Bites,23.236078,77.456609
+1435,North Indian Point 1435,Ayodhya Bypass,"North Indian, Mughlai",650.0,4.4,120.0,"Dine-in, Delivery",23.251711,77.468296
+1436,South Indian Point 1436,Ayodhya Bypass,"South Indian, Chinese",550.0,4.5,10.0,Quick Bites,23.250629,77.46287
+1437,Pizza Point 1437,Ayodhya Bypass,Pizza,410.0,,175.0,Delivery Only,23.240545,77.462088
+1438,Desserts Point 1438,Ayodhya Bypass,Desserts,620.0,4.6,38.0,Dine-in,23.237075,77.478418
+1439,Mughlai Point 1439,Ayodhya Bypass,Mughlai,450.0,3.4,88.0,"Dine-in, Delivery",23.239118,77.483372
+1440,Bakery Point 1440,Ayodhya Bypass,Bakery,340.0,3.8,,Delivery Only,23.246029,77.463198
+1441,Continental Point 1441,AYODHYA BYPASS,Continental,490.0,3.6,185.0,Dine-in,23.24617,77.46045
+1442,Street Food Point 1442,Ayodhya Bypass,Street Food,330.0,4.1,353.0,Dine-in,23.239627,77.470976
+1443,North Indian Point 1443,Ayodhya Bypass,"North Indian, Mughlai",500.0,3.9,105.0,Dine-in,23.241901,77.463821
+1444,Desserts Point 1444,Ayodhya Bypass,Desserts,450.0,3.6,11.0,Dine-in,23.240929,77.464771
+1445,Pizza Point 1445,Ayodhya Bypass,Pizza,620.0,2.9,521.0,"Dine-in, Delivery",23.234787,77.462223
+1446,Street Food Point 1446,Ayodhya Bypass,Street Food,400.0,4.3,65.0,Dine-in,23.24038,77.457223
+1447,Bakery Point 1447,Ayodhya Bypass,Bakery,420.0,4.0,40.0,Quick Bites,23.250106,77.474003
+1448,Street Food Point 1448,Ayodhya Bypass,Street Food,460.0,3.4,221.0,Delivery Only,23.244427,77.454343
+1449,Pizza Point 1449,Ayodhya Bypass,Pizza,460.0,3.6,55.0,Cafe,23.239816,77.456699
+1450,Desserts Point 1450,Ayodhya Bypass,Desserts,410.0,3.5,117.0,Cafe,23.242515,77.469835
+1451,Pizza Point 1451,Ayodhya Bypass,Pizza,620.0,4.0,771.0,Quick Bites,23.245099,77.462888
+1452,Bakery Point 1452,Ayodhya Bypass,Bakery,720.0,3.7,131.0,Quick Bites,23.250709,77.462801
+1453,Pizza Point 1453,Ayodhya Bypass,Pizza,270.0,3.5,91.0,Delivery Only,23.245258,77.473068
+1454,Bakery Point 1454,Ayodhya Bypass,Bakery,480.0,4.6,400.0,Dine-in,23.23242,77.470183
+1455,Desserts Point 1455,Ayodhya Bypass,Desserts,360.0,4.1,147.0,Dine-in,23.244817,77.472038
+1456,Bakery Point 1456,Ayodhya Bypass,Bakery,570.0,3.8,151.0,"Dine-in, Delivery",23.238371,77.466323
+1457,South Indian Point 1457,Ayodhya Bypass,"South Indian, Chinese",620.0,,72.0,Dine-in,23.248118,77.47477
+1458,Mughlai Point 1458,Ayodhya Bypass,Mughlai,770.0,4.8,183.0,Dine-in,23.246777,77.467251
+1459,South Indian Point 1459,Ayodhya Bypass,South Indian,630.0,4.2,29.0,Delivery Only,23.241182,77.459432
+1460,South Indian Point 1460,Ayodhya Bypass,"South Indian, Chinese",490.0,4.1,457.0,Delivery Only,23.250187,77.474113
+1461,Continental Point 1461,Ayodhya Bypass,Continental,480.0,4.5,237.0,Cafe,23.25203,77.462808
+1462,Mughlai Point 1462,Ayodhya Bypass,Mughlai,400.0,3.5,105.0,Cafe,23.254206,77.463934
+1463,Pizza Point 1463,Ayodhya Bypass,Pizza,510.0,3.5,49.0,Dine-in,23.243275,77.466724
+1464,Desserts Point 1464,Ayodhya Bypass,Desserts,460.0,3.7,43.0,Cafe,23.246495,77.459639
+1465,Street Food Point 1465,AYODHYA BYPASS,Street Food,370.0,3.7,75.0,Dine-in,23.245595,77.461139
+1466,North Indian Point 1466,Ayodhya Bypass,"North Indian, Mughlai",330.0,4.1,144.0,Delivery Only,23.243947,77.469012
+1467,Biryani Point 1467,Ayodhya Bypass,Biryani,480.0,4.4,282.0,Dine-in,23.23902,77.457606
+1468,Street Food Point 1468,Ayodhya Bypass,Street Food,620.0,4.6,208.0,Dine-in,23.246988,77.4682
+1469,Mughlai Point 1469,Ayodhya Bypass,Mughlai,350.0,3.5,497.0,Cafe,23.232636,77.468474
+1470,South Indian Point 1470,Govindpura,South Indian,260.0,3.4,40.0,Delivery Only,23.245511,77.442053
+1471,Desserts Point 1471,GOVINDPURA,Desserts,300.0,2.9,137.0,Delivery Only,23.240224,77.456642
+1472,Street Food Point 1472,Govindpura,Street Food,240.0,3.5,421.0,Dine-in,23.248813,77.453295
+1473,Fast Food Point 1473,Govindpura,Fast Food,120.0,,275.0,Cafe,23.23874,77.453622
+1474,Cafe Point 1474,Govindpura,Cafe,300.0,3.2,180.0,Dine-in,23.252338,77.458447
+1475,Italian Point 1475,Govindpura,Italian,360.0,3.4,109.0,Cafe,23.249655,77.468232
+1476,Bakery Point 1476,Govindpura,Bakery,100.0,4.1,78.0,Dine-in,23.250113,77.467509
+1477,North Indian Point 1477,Govindpura,"North Indian, Mughlai",550.0,3.9,384.0,Delivery Only,23.249885,77.455707
+1478,Continental Point 1478,Govindpura,Continental,230.0,3.5,131.0,Dine-in,23.254098,77.463613
+1479,Biryani Point 1479,Govindpura,Biryani,330.0,3.5,114.0,Quick Bites,23.249066,77.464743
+1480,North Indian Point 1480,Govindpura,North Indian,130.0,3.8,88.0,Dine-in,23.240813,77.464544
+1481,Continental Point 1481,Govindpura,Continental,320.0,3.4,36.0,Delivery Only,23.247916,77.450716
+1482,Italian Point 1482,GOVINDPURA,Italian,450.0,3.4,251.0,Quick Bites,23.24207,77.462521
+1483,Italian Point 1483,Govindpura,Italian,330.0,3.3,24.0,Delivery Only,23.252403,77.459612
+1484,Italian Point 1484,Govindpura,Italian,250.0,3.1,218.0,Cafe,23.240713,77.465382
+1485,North Indian Point 1485,Govindpura,"North Indian, Mughlai",260.0,3.7,86.0,Dine-in,23.23007,77.456051
+1486,Street Food Point 1486,Govindpura,Street Food,370.0,3.2,487.0,Quick Bites,23.24236,77.463298
+1487,Biryani Point 1487,Govindpura,Biryani,330.0,3.0,,Cafe,23.237656,77.464054
+1488,South Indian Point 1488,Govindpura,South Indian,370.0,3.7,7.0,Delivery Only,23.23677,77.455743
+1489,Desserts Point 1489,Govindpura,Desserts,290.0,3.3,75.0,Delivery Only,23.239579,77.45575
+1490,North Indian Point 1490,BAIRAGARH,North Indian,340.0,3.4,396.0,Dine-in,23.273102,77.339096
+1491,Pizza Point 1491,Bairagarh,Pizza,270.0,3.3,6.0,Dine-in,23.284651,77.348318
+1492,Mughlai Point 1492,Bairagarh,Mughlai,330.0,3.4,113.0,Dine-in,23.281526,77.342767
+1493,Mughlai Point 1493,Bairagarh,Mughlai,80.0,3.5,43.0,Delivery Only,23.284038,77.334412
+1494,Biryani Point 1494,Bairagarh,Biryani,270.0,3.5,47.0,Cafe,23.273607,77.352159
+1495,Cafe Point 1495,Bairagarh,Cafe,210.0,3.2,269.0,Quick Bites,23.279223,77.348479
+1496,North Indian Point 1496,Bairagarh,North Indian,220.0,3.8,763.0,"Dine-in, Delivery",23.278931,77.336815
+1497,Mughlai Point 1497,Bairagarh,Mughlai,90.0,3.3,30.0,Delivery Only,23.27571,77.338829
+1498,Cafe Point 1498,Bairagarh,Cafe,80.0,4.0,,Dine-in,23.282334,77.346509
+1499,South Indian Point 1499,Bairagarh,South Indian,280.0,3.2,,Dine-in,23.27724,77.339285
+1500,Street Food Point 1500,Bairagarh,Street Food,300.0,3.5,264.0,"Dine-in, Delivery",23.277758,77.341956
+1501,Italian Point 1501,Bairagarh,Italian,230.0,3.5,5.0,Dine-in,23.282603,77.349031
+1502,South Indian Point 1502,Bairagarh,"South Indian, Chinese",170.0,3.2,162.0,Dine-in,23.280248,77.347658
+1503,Chinese Point 1503,Bairagarh,Chinese,410.0,3.1,41.0,Dine-in,23.271594,77.345363
+1504,Italian Point 1504,Bairagarh,Italian,280.0,3.2,24.0,Dine-in,23.279336,77.33962
+1505,Street Food Point 1505,Char Imli,Street Food,410.0,4.4,46.0,Quick Bites,23.231361,77.402735
+1506,Desserts Point 1506,Char Imli,Desserts,290.0,3.4,65.0,Dine-in,23.237318,77.397673
+1507,Mughlai Point 1507,Char Imli,Mughlai,140.0,4.1,283.0,Delivery Only,23.23814,77.398046
+1508,Bakery Point 1508,CHAR IMLI,Bakery,310.0,3.9,44.0,Delivery Only,23.236682,77.402172
+1509,Street Food Point 1509,Char Imli,Street Food,370.0,3.2,15.0,Dine-in,23.230319,77.407983
+1510,Pizza Point 1510,Char Imli,Pizza,210.0,4.1,14.0,Dine-in,23.228797,77.400075
+1511,Street Food Point 1511,Char Imli,Street Food,290.0,3.3,201.0,Quick Bites,23.233318,77.389044
+1512,Cafe Point 1512,Char Imli,Cafe,190.0,4.4,105.0,Cafe,23.248356,77.400066
+1513,Mughlai Point 1513,Char Imli,Mughlai,340.0,3.5,49.0,Delivery Only,23.229286,77.395938
+1514,Cafe Point 1514,Char Imli,Cafe,260.0,4.0,,Dine-in,23.231878,77.398371
+1515,Pizza Point 1515,Char Imli,Pizza,230.0,3.6,3.0,Cafe,23.238712,77.392102
+1516,Fast Food Point 1516,Char Imli,Fast Food,250.0,4.0,10.0,Delivery Only,23.229919,77.407498
+1517,Cafe Point 1517,Char Imli,Cafe,440.0,3.7,63.0,Dine-in,23.242171,77.402869
+1518,Bakery Point 1518,Char Imli,Bakery,340.0,4.2,269.0,Delivery Only,23.231725,77.394778
+1519,Cafe Point 1519,Char Imli,Cafe,380.0,3.7,8.0,Delivery Only,23.239301,77.387359
+1520,Desserts Point 1520,Char Imli,Desserts,400.0,3.8,26.0,Cafe,23.236374,77.388853
+1521,North Indian Point 1521,CHAR IMLI,North Indian,420.0,3.8,257.0,Quick Bites,23.242825,77.411033
+1522,Street Food Point 1522,Char Imli,Street Food,450.0,3.4,12.0,Cafe,23.242276,77.410409
+1523,Cafe Point 1523,JAHANGIRABAD,Cafe,510.0,3.3,216.0,Dine-in,23.249502,77.423133
+1524,Mughlai Point 1524,Jahangirabad,Mughlai,470.0,3.7,495.0,Quick Bites,23.262993,77.41636
+1525,Cafe Point 1525,Jahangirabad,Cafe,520.0,3.2,609.0,Dine-in,23.253303,77.411286
+1526,Desserts Point 1526,Jahangirabad,Desserts,330.0,3.7,120.0,Dine-in,23.254458,77.420864
+1527,Chinese Point 1527,Jahangirabad,Chinese,300.0,2.8,46.0,Cafe,23.24808,77.421824
+1528,Cafe Point 1528,Jahangirabad,Cafe,370.0,3.2,18.0,Dine-in,23.245534,77.417827
+1529,Cafe Point 1529,JAHANGIRABAD,Cafe,290.0,4.1,927.0,Delivery Only,23.252243,77.404571
+1530,Bakery Point 1530,Jahangirabad,Bakery,460.0,3.7,35.0,Delivery Only,23.24416,77.416173
+1531,Italian Point 1531,Jahangirabad,Italian,200.0,3.2,203.0,Dine-in,23.256177,77.409576
+1532,Cafe Point 1532,Jahangirabad,Cafe,140.0,3.7,161.0,Quick Bites,23.244462,77.416072
+1533,Fast Food Point 1533,Jahangirabad,Fast Food,520.0,3.0,134.0,"Dine-in, Delivery",23.248378,77.415814
+1534,Mughlai Point 1534,Jahangirabad,Mughlai,450.0,3.9,68.0,Quick Bites,23.248842,77.42238
+1535,Desserts Point 1535,JAHANGIRABAD,Desserts,210.0,4.3,257.0,Dine-in,23.256308,77.409127
+1536,Mughlai Point 1536,Jahangirabad,Mughlai,320.0,3.7,10.0,Dine-in,23.249132,77.41499
+1537,Continental Point 1537,Jahangirabad,Continental,310.0,4.0,733.0,Dine-in,23.250746,77.42672
+1538,Desserts Point 1538,Jahangirabad,Desserts,270.0,3.7,264.0,Cafe,23.253219,77.412853
+1539,Chinese Point 1539,Jahangirabad,Chinese,260.0,3.3,105.0,Dine-in,23.25,77.41283
+1540,Cafe Point 1540,Jahangirabad,Cafe,200.0,3.5,196.0,Cafe,23.250384,77.413432
+1541,Bakery Point 1541,Jahangirabad,Bakery,290.0,3.4,50.0,Dine-in,23.26017,77.415834
+1542,Cafe Point 1542,Jahangirabad,Cafe,140.0,3.3,21.0,Dine-in,23.250462,77.416035
+1543,Cafe Point 1543,Jahangirabad,Cafe,470.0,3.7,13.0,Cafe,23.253614,77.419109
+1544,Desserts Point 1544,JAHANGIRABAD,Desserts,210.0,3.4,163.0,"Dine-in, Delivery",23.249101,77.405287
+1545,Cafe Point 1545,T.T. Nagar,Cafe,420.0,3.7,92.0,Dine-in,23.231935,77.389867
+1546,Mughlai Point 1546,T.T. Nagar,Mughlai,540.0,4.0,308.0,Dine-in,23.229158,77.393096
+1547,Continental Point 1547,T.T. Nagar,Continental,410.0,3.9,41.0,Delivery Only,23.231181,77.397795
+1548,Pizza Point 1548,T.T. Nagar,Pizza,570.0,3.7,28.0,Dine-in,23.230545,77.397889
+1549,Biryani Point 1549,T.T. Nagar,Biryani,550.0,4.1,270.0,Delivery Only,23.237172,77.391154
+1550,Desserts Point 1550,T.T. Nagar,Desserts,490.0,3.6,27.0,Cafe,23.23633,77.389308
+1551,Desserts Point 1551,T.T. Nagar,Desserts,620.0,3.8,491.0,Dine-in,23.231813,77.399135
+1552,South Indian Point 1552,T.T. Nagar,"South Indian, Chinese",410.0,3.9,12.0,Delivery Only,23.22991,77.396066
+1553,North Indian Point 1553,T.T. Nagar,"North Indian, Mughlai",180.0,4.4,76.0,Dine-in,23.223174,77.398718
+1554,Italian Point 1554,T.T. Nagar,Italian,540.0,4.0,26.0,Delivery Only,23.239922,77.406318
+1555,Cafe Point 1555,T.T. NAGAR,Cafe,460.0,2.9,65.0,Delivery Only,23.236174,77.398342
+1556,Cafe Point 1556,T.T. Nagar,Cafe,500.0,3.5,27.0,Dine-in,23.236724,77.404241
+1557,Bakery Point 1557,T.T. Nagar,Bakery,330.0,5.0,543.0,Delivery Only,23.238941,77.400549
+1558,Pizza Point 1558,T.T. Nagar,Pizza,640.0,3.5,482.0,Delivery Only,23.241195,77.402469
+1559,Pizza Point 1559,T.T. Nagar,Pizza,480.0,3.9,36.0,Cafe,23.243272,77.387514
+1560,Street Food Point 1560,T.T. Nagar,Street Food,550.0,4.1,352.0,"Dine-in, Delivery",23.234837,77.402706
+1561,Pizza Point 1561,T.T. Nagar,Pizza,740.0,3.7,153.0,"Dine-in, Delivery",23.235391,77.39303
+1562,South Indian Point 1562,T.T. Nagar,"South Indian, Chinese",380.0,3.8,28.0,Delivery Only,23.226757,77.396895
+1563,South Indian Point 1563,T.T. Nagar,"South Indian, Chinese",290.0,3.5,53.0,Delivery Only,23.22201,77.391692
+1564,North Indian Point 1564,T.T. Nagar,North Indian,680.0,4.6,35.0,Dine-in,23.22662,77.393715
+1565,Italian Point 1565,T.T. Nagar,Italian,480.0,3.2,6.0,Dine-in,23.236689,77.408672
+1566,Street Food Point 1566,T.T. Nagar,Street Food,580.0,4.2,170.0,Dine-in,23.229811,77.388593
+1567,Bakery Point 1567,T.T. Nagar,Bakery,540.0,4.9,71.0,Dine-in,23.231789,77.399919
+1568,Desserts Point 1568,T.T. Nagar,Desserts,470.0,3.7,17.0,Dine-in,23.227653,77.397629
+1569,Desserts Point 1569,T.T. Nagar,Desserts,600.0,4.7,106.0,Quick Bites,23.234374,77.404446
+1570,Desserts Point 1570,T.T. Nagar,Desserts,530.0,4.3,303.0,Delivery Only,23.226816,77.392829
+1571,North Indian Point 1571,T.T. Nagar,"North Indian, Mughlai",390.0,3.7,31.0,Dine-in,23.236135,77.386991
+1572,Italian Point 1572,T.T. Nagar,Italian,310.0,4.6,190.0,Dine-in,23.233428,77.390239
+1573,North Indian Point 1573,T.T. Nagar,North Indian,420.0,3.5,77.0,Delivery Only,23.238991,77.396145
+1574,Desserts Point 1574,T.T. NAGAR,Desserts,370.0,3.5,46.0,Delivery Only,23.238937,77.40556
+1575,Cafe Point 1575,T.T. Nagar,Cafe,520.0,4.0,287.0,"Dine-in, Delivery",23.22716,77.404043
+1576,Desserts Point 1576,T.T. Nagar,Desserts,540.0,3.8,48.0,Quick Bites,23.222121,77.391648
+1577,South Indian Point 1577,T.T. Nagar,"South Indian, Chinese",740.0,4.0,454.0,"Dine-in, Delivery",23.236358,77.399125
+1578,North Indian Point 1578,T.T. NAGAR,North Indian,620.0,3.6,225.0,Dine-in,23.23059,77.397073
+1579,Desserts Point 1579,T.T. Nagar,Desserts,730.0,3.5,193.0,Dine-in,23.244387,77.392313
+1580,Desserts Point 1580,T.T. Nagar,Desserts,400.0,4.2,93.0,Delivery Only,23.235906,77.401202
+1581,Desserts Point 1581,T.T. Nagar,Desserts,630.0,3.6,23.0,"Dine-in, Delivery",23.223951,77.391058
+1582,North Indian Point 1582,T.T. Nagar,"North Indian, Mughlai",500.0,3.6,17.0,Dine-in,23.230843,77.413023
+1583,Mughlai Point 1583,T.T. Nagar,Mughlai,590.0,3.9,345.0,Cafe,23.235669,77.393046
+1584,Street Food Point 1584,T.T. Nagar,Street Food,520.0,4.0,69.0,Cafe,23.228483,77.393267
+1585,Desserts Point 1585,T.T. Nagar,Desserts,450.0,3.8,32.0,"Dine-in, Delivery",23.240156,77.390453
+1586,Continental Point 1586,T.T. Nagar,Continental,590.0,,516.0,Quick Bites,23.235412,77.393668
+1587,Italian Point 1587,T.T. Nagar,Italian,600.0,4.4,54.0,Delivery Only,23.237765,77.395445
+1588,Cafe Point 1588,T.T. Nagar,Cafe,560.0,4.3,185.0,Delivery Only,23.231622,77.386389
+1589,Street Food Point 1589,T.T. NAGAR,Street Food,410.0,2.9,154.0,Dine-in,23.234884,77.391931
+1590,Italian Point 1590,T.T. Nagar,Italian,370.0,3.4,10.0,Cafe,23.224687,77.40276
+1591,Cafe Point 1591,T.T. Nagar,Cafe,620.0,3.6,77.0,Delivery Only,23.232634,77.399329
+1592,Continental Point 1592,T.T. Nagar,Continental,340.0,3.4,107.0,Delivery Only,23.228974,77.397225
+1593,North Indian Point 1593,T.T. Nagar,North Indian,430.0,2.9,75.0,Delivery Only,23.223172,77.387282
+1594,Mughlai Point 1594,T.T. Nagar,Mughlai,430.0,4.1,303.0,Cafe,23.230479,77.393903
+1595,Bakery Point 1595,Chuna Bhatti,Bakery,210.0,4.6,387.0,Dine-in,23.195712,77.448128
+1596,South Indian Point 1596,Chuna Bhatti,"South Indian, Chinese",350.0,3.6,86.0,Dine-in,23.199496,77.444696
+1597,Italian Point 1597,Chuna Bhatti,Italian,410.0,3.9,44.0,Dine-in,23.199361,77.442277
+1598,Italian Point 1598,Chuna Bhatti,Italian,240.0,3.9,99.0,Quick Bites,23.201869,77.447582
+1599,Pizza Point 1599,Chuna Bhatti,Pizza,300.0,3.5,115.0,"Dine-in, Delivery",23.201932,77.444933
+1600,Desserts Point 1600,Chuna Bhatti,Desserts,210.0,3.8,126.0,Quick Bites,23.20173,77.441624
+1601,Pizza Point 1601,Chuna Bhatti,Pizza,140.0,3.3,241.0,Quick Bites,23.195308,77.440442
+1602,North Indian Point 1602,Chuna Bhatti,"North Indian, Mughlai",100.0,3.7,85.0,"Dine-in, Delivery",23.203676,77.449767
+1603,Bakery Point 1603,Chuna Bhatti,Bakery,460.0,3.6,63.0,Dine-in,23.193745,77.437967
+1604,South Indian Point 1604,Chuna Bhatti,"South Indian, Chinese",370.0,3.3,18.0,Dine-in,23.199446,77.437255
+1605,North Indian Point 1605,Chuna Bhatti,"North Indian, Mughlai",230.0,3.7,91.0,Dine-in,23.209419,77.445412
+1606,Pizza Point 1606,Chuna Bhatti,Pizza,230.0,3.1,45.0,Cafe,23.212819,77.437418
+1607,North Indian Point 1607,Chuna Bhatti,"North Indian, Mughlai",200.0,3.7,95.0,Cafe,23.210486,77.4393
+1608,North Indian Point 1608,Chuna Bhatti,"North Indian, Mughlai",280.0,3.1,210.0,Dine-in,23.197703,77.444258
+1609,North Indian Point 1609,PIPLANI,North Indian,450.0,4.0,101.0,Quick Bites,23.261674,77.480171
+1610,Mughlai Point 1610,Piplani,Mughlai,130.0,3.0,127.0,Delivery Only,23.263224,77.480546
+1611,Chinese Point 1611,Piplani,Chinese,90.0,3.5,83.0,Dine-in,23.265873,77.46677
+1612,South Indian Point 1612,Piplani,South Indian,470.0,3.7,71.0,Cafe,23.259223,77.466688
+1613,Italian Point 1613,Piplani,Italian,80.0,3.2,99.0,Dine-in,23.25334,77.481882
+1614,Street Food Point 1614,PIPLANI,Street Food,300.0,3.2,37.0,Dine-in,23.251427,77.476331
+1615,North Indian Point 1615,Piplani,North Indian,100.0,3.5,283.0,Dine-in,23.256774,77.481411
+1616,Biryani Point 1616,Piplani,Biryani,300.0,3.0,112.0,Cafe,23.26602,77.475731
+1617,Pizza Point 1617,Piplani,Pizza,470.0,4.4,40.0,Quick Bites,23.253416,77.466138
+1618,Pizza Point 1618,Piplani,Pizza,190.0,3.9,504.0,Delivery Only,23.256264,77.475662
+1619,Pizza Point 1619,Lalghati,Pizza,240.0,3.6,382.0,Delivery Only,23.279157,77.383495
+1620,Pizza Point 1620,Lalghati,Pizza,190.0,2.6,213.0,"Dine-in, Delivery",23.277742,77.387877
+1621,Bakery Point 1621,Lalghati,Bakery,360.0,2.6,4.0,Dine-in,23.274253,77.376586
+1622,Fast Food Point 1622,Lalghati,Fast Food,220.0,,247.0,Delivery Only,23.287615,77.378463
+1623,Mughlai Point 1623,LALGHATI,Mughlai,250.0,3.3,128.0,Cafe,23.266006,77.379449
+1624,Fast Food Point 1624,Lalghati,Fast Food,280.0,3.6,99.0,"Dine-in, Delivery",23.288586,77.384093
+1625,North Indian Point 1625,Lalghati,"North Indian, Mughlai",430.0,3.9,119.0,Dine-in,23.274817,77.379385
+1626,Italian Point 1626,Lalghati,Italian,160.0,2.8,17.0,Dine-in,23.279029,77.389168
+1627,Pizza Point 1627,Lalghati,Pizza,400.0,3.7,588.0,Dine-in,23.271572,77.381179
+1628,Pizza Point 1628,Lalghati,Pizza,410.0,3.2,123.0,Dine-in,23.287674,77.388382
+1629,North Indian Point 1629,Lalghati,North Indian,340.0,3.2,12.0,Quick Bites,23.27332,77.372326
+1630,Pizza Point 1630,Lalghati,Pizza,350.0,3.1,100.0,Dine-in,23.278781,77.36874
+1631,North Indian Point 1631,Lalghati,North Indian,340.0,3.8,91.0,Cafe,23.275296,77.384613
+1632,Chinese Point 1632,Karond,Chinese,370.0,3.2,168.0,"Dine-in, Delivery",23.287134,77.426149
+1633,Bakery Point 1633,KAROND,Bakery,360.0,4.1,37.0,Delivery Only,23.275483,77.421022
+1634,Street Food Point 1634,Karond,Street Food,350.0,3.2,232.0,Cafe,23.285849,77.410462
+1635,North Indian Point 1635,Karond,"North Indian, Mughlai",350.0,3.7,262.0,Dine-in,23.27261,77.425171
+1636,Desserts Point 1636,Karond,Desserts,80.0,3.4,365.0,Dine-in,23.281413,77.426014
+1637,Pizza Point 1637,Karond,Pizza,440.0,3.0,53.0,Delivery Only,23.2844,77.415426
+1638,North Indian Point 1638,Karond,"North Indian, Mughlai",210.0,3.4,16.0,Dine-in,23.285136,77.416567
+1639,Continental Point 1639,Karond,Continental,180.0,3.6,5.0,Dine-in,23.293851,77.420268
+1640,Fast Food Point 1640,Karond,Fast Food,380.0,3.5,43.0,Dine-in,23.291004,77.426942
+1641,Street Food Point 1641,Karond,Street Food,450.0,3.0,55.0,Dine-in,23.280313,77.423441
+1642,Bakery Point 1642,Karond,Bakery,490.0,3.8,54.0,Cafe,23.279493,77.421127
+1643,Biryani Point 1643,Karond,Biryani,210.0,3.3,14.0,Dine-in,23.290242,77.424818
+1644,Bakery Point 1644,Karond,Bakery,410.0,4.4,53.0,Quick Bites,23.289204,77.441888
+1645,Biryani Point 1645,Karond,Biryani,290.0,3.7,144.0,Dine-in,23.2914,77.423069
+1646,Chinese Point 1646,Karond,Chinese,270.0,,203.0,Dine-in,23.286974,77.430042
+1647,Biryani Point 1647,Karond,Biryani,330.0,3.8,23.0,Quick Bites,23.297297,77.423285
+1648,Desserts Point 1648,Awadhpuri,Desserts,290.0,3.8,493.0,Quick Bites,23.211479,77.465966
+1649,Cafe Point 1649,AWADHPURI,Cafe,80.0,3.7,157.0,Dine-in,23.211233,77.442649
+1650,North Indian Point 1650,Awadhpuri,"North Indian, Mughlai",570.0,3.2,32.0,Cafe,23.218896,77.464867
+1651,Bakery Point 1651,Awadhpuri,Bakery,320.0,3.4,47.0,"Dine-in, Delivery",23.223106,77.465317
+1652,Mughlai Point 1652,AWADHPURI,Mughlai,330.0,3.7,256.0,Delivery Only,23.217734,77.463979
+1653,Desserts Point 1653,Awadhpuri,Desserts,590.0,3.8,52.0,Delivery Only,23.212715,77.456746
+1654,Chinese Point 1654,Awadhpuri,Chinese,390.0,3.5,39.0,Delivery Only,23.212271,77.453761
+1655,Pizza Point 1655,Awadhpuri,Pizza,270.0,3.5,133.0,Cafe,23.218817,77.450259
+1656,Cafe Point 1656,Awadhpuri,Cafe,350.0,3.6,21.0,Dine-in,23.221955,77.460282
+1657,North Indian Point 1657,Awadhpuri,North Indian,80.0,3.4,111.0,Delivery Only,23.200856,77.45691
+1658,Cafe Point 1658,Awadhpuri,Cafe,250.0,3.6,122.0,Cafe,23.213118,77.462521
+1659,South Indian Point 1659,Awadhpuri,South Indian,270.0,4.0,87.0,Delivery Only,23.212403,77.464763
+1660,Desserts Point 1660,Awadhpuri,Desserts,300.0,3.5,53.0,"Dine-in, Delivery",23.213823,77.455973
+1661,Pizza Point 1661,Awadhpuri,Pizza,100.0,3.4,7.0,Delivery Only,23.209167,77.465894
+1662,Bakery Point 1662,AWADHPURI,Bakery,330.0,3.2,125.0,Delivery Only,23.21809,77.449535
+1663,North Indian Point 1663,Awadhpuri,North Indian,370.0,3.2,116.0,Delivery Only,23.200678,77.457025
+1664,Cafe Point 1664,AWADHPURI,Cafe,470.0,3.0,333.0,Quick Bites,23.215399,77.456208
+1665,Bakery Point 1665,Awadhpuri,Bakery,300.0,3.8,104.0,"Dine-in, Delivery",23.218324,77.465147
+1666,Cafe Point 1666,Awadhpuri,Cafe,490.0,3.7,79.0,Dine-in,23.217964,77.442872
+1224,Chinese Point 1224,Kolar Road,Chinese,330.0,4.4,55.0,Quick Bites,23.182854,77.413737
+1362,Pizza Point 1362,Bittan Market,Pizza,590.0,3.7,24.0,Quick Bites,23.236466,77.424568
+1047,Fast Food Point 1047,MP NAGAR,Fast Food,480.0,3.9,197.0,Quick Bites,23.238577,77.437778
+1507,Mughlai Point 1507,Char Imli,Mughlai,140.0,4.1,283.0,Delivery Only,23.23814,77.398046
+1443,North Indian Point 1443,Ayodhya Bypass,"North Indian, Mughlai",500.0,3.9,105.0,Dine-in,23.241901,77.463821
+1289,Biryani Point 1289,Hoshangabad Road,Biryani,380.0,3.2,302.0,Dine-in,23.186329,77.454778
+1590,Italian Point 1590,T.T. Nagar,Italian,370.0,3.4,10.0,Cafe,23.224687,77.40276
+1023,Street Food Point 1023,MP NAGAR,Street Food,400.0,3.5,192.0,Quick Bites,23.239224,77.43264
+1365,South Indian Point 1365,Bittan Market,"South Indian, Chinese",530.0,4.1,70.0,Cafe,23.234351,77.424118
+1104,Chinese Point 1104,NEW MARKET,Chinese,300.0,4.5,10.0,Dine-in,23.240052,77.408713
+1448,Street Food Point 1448,Ayodhya Bypass,Street Food,460.0,3.4,221.0,Delivery Only,23.244427,77.454343
+1358,Desserts Point 1358,Bittan Market,Desserts,900.0,3.3,93.0,Dine-in,23.229485,77.427902
+1233,Biryani Point 1233,Kolar Road,Biryani,190.0,2.9,118.0,Dine-in,23.179263,77.421075
+1446,Street Food Point 1446,Ayodhya Bypass,Street Food,400.0,4.3,65.0,Dine-in,23.24038,77.457223
+1638,North Indian Point 1638,Karond,"North Indian, Mughlai",210.0,3.4,16.0,Dine-in,23.285136,77.416567
